@@ -1,5 +1,5 @@
 window.__FUND_DATA__ = {
-  "generatedAt": "2026-12-18 02:17:35",
+  "generatedAt": "2026-12-18 03:30:16",
   "marketNews": {
     "stock": "德勤：2026年A股IPO融资额增长80% 北交所新股数居首",
     "bond": "中国投资者据悉于近月买入法国国债"
