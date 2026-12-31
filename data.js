@@ -1,5 +1,5 @@
 window.__FUND_DATA__ = {
-  "generatedAt": "2027-01-01 04:28:35",
+  "generatedAt": "2027-01-01 05:11:11",
   "marketNews": {
     "stock": "ST华谊：股票收盘价低于1元 存在被终止上市风险",
     "bond": "财政部公布2027年第一季度国债发行有关安排"
